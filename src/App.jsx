@@ -15,6 +15,7 @@ import Banners from './pages/Banners'
 import SpecialDates from './pages/SpecialDates'
 import Users from './pages/Users'
 import Settings from './pages/Settings'
+import Popup from './components/Popup'
 
 const ProtectedRoute = ({ children, requireSuperAdmin = false }) => {
   const { user, loading } = useAuth()
@@ -97,6 +98,7 @@ const AppRoutes = () => {
 const App = () => {
   return (
     <AuthProvider>
+      <Popup />
       <AppRoutes />
     </AuthProvider>
   )
